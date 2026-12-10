@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=22">
+<link rel="stylesheet" href="styles.css?v=32">
 <link rel="preload" as="image" href="img/hero-armazem.jpg">
 </head>
 <body>
@@ -148,7 +148,7 @@
         <div class="seg" role="group" aria-label="Período da comparação">
           <button type="button" data-h="m12" aria-pressed="true">12 meses</button>
           <button type="button" data-h="m36" aria-pressed="false">36 meses</button>
-          <button type="button" data-h="life" aria-pressed="false">Ciclo completo · 750 usos</button>
+          <button type="button" data-h="life" aria-pressed="false"><span class="seg-long">Ciclo completo · </span>750 usos</button>
         </div>
       </div>
       <h2 id="res-title" class="sr-only">Seu resultado</h2>
@@ -174,67 +174,55 @@
 
 <!-- VANTAGENS (scroll) -->
 <section data-grid class="sec adv" id="vantagens" aria-labelledby="adv-title">
-  <h2 id="adv-title" class="sr-only">Vantagens da LogistikBand</h2>
-  <div class="adv-track">
-    <div class="adv-stick">
-      <div class="adv-text" aria-live="polite">
-        <div class="adv-item is-on"><p class="adv-stat"><b>52x</b><span>menos<br>custo</span></p><p class="adv-sub">O filme custa 52 vezes o valor das cintas ao longo da vida útil de um conjunto.</p></div>
-        <div class="adv-item"><p class="adv-stat"><b>750</b><span>usos por<br>conjunto</span></p><p class="adv-sub">Cada conjunto volta para a próxima carga. O filme vai para o lixo já na primeira.</p></div>
-        <div class="adv-item"><p class="adv-stat"><b>0 kg</b><span>de filme<br>no lixo</span></p><p class="adv-sub">Menos plástico descartado a cada carga, mais perto das metas de ESG.</p></div>
-        <div class="adv-item"><p class="adv-stat"><b>15º</b><span>uso e<br>já pagou</span></p><p class="adv-sub">É quando o investimento se paga no cenário de referência. Dali em diante, é economia.</p></div>
-      </div>
-
-      <figure class="adv-media" data-cursor="Segura firme">
-        <img class="is-on" src="img/pallet.jpg" alt="Caixas paletizadas presas por cinta LogistikBand" width="1100" height="1375" loading="lazy">
-        <img src="img/reutiliza.jpg" alt="Rolos de LogistikBand prontos para o próximo uso" width="900" height="1125" loading="lazy">
-        <img src="img/l-ponta.jpg" alt="Ponta da cinta LogistikBand" width="700" height="875" loading="lazy">
-        <img src="img/operadora.jpg" alt="Operadora fixando a carga com LogistikBand" width="1100" height="1375" loading="lazy">
-        <span class="rings" aria-hidden="true"><i></i><i></i><i></i></span>
-        <svg class="arc" viewBox="0 0 400 520" aria-hidden="true">
-          <circle cx="200" cy="260" r="150" fill="none" stroke="rgba(254,255,239,.3)" stroke-width="1.5" stroke-dasharray="2 6"/>
-          <path id="arc-path" fill="none" stroke="#FEFFEF" stroke-width="3" stroke-linecap="round"/>
-          <circle id="arc-a" r="8" fill="#FEFFEF"/><circle id="arc-b" r="8" fill="#FEFFEF"/>
-        </svg>
-        <span class="arc-pill" id="arc-pill">−98%</span>
-      </figure>
-
-      <div class="adv-chart" aria-hidden="true">
-        <div class="ch is-on" data-ch="bars">
-          <p class="ch-t">Custo de um conjunto em 750 usos</p>
-          <div class="hb"><span>Filme stretch</span><div class="hb-t"><i style="--w:100%"></i></div><b>R$ 4.050</b></div>
-          <div class="hb hb--b"><span>LogistikBand</span><div class="hb-t"><i style="--w:1.9%"></i></div><b>R$ 77</b></div>
-        </div>
-        <div class="ch" data-ch="dots">
-          <p class="ch-t">Um conjunto = 750 cargas</p>
-          <div class="dots" id="dots"></div>
-          <p class="ch-n"><i class="k k--a"></i>1 carga com filme = 1 uso <i class="k k--b"></i>1 conjunto de cintas = 750 usos</p>
-        </div>
-        <div class="ch" data-ch="line">
-          <p class="ch-t">Filme descartado em 12 meses · 1.000 cargas/mês</p>
-          <svg class="lc" viewBox="0 0 320 180">
-            <g class="ax"><path d="M30 150H310M30 20V150"/><text x="24" y="24" text-anchor="end">3,6 t</text><text x="24" y="153" text-anchor="end">0</text><text x="30" y="168">mês 1</text><text x="310" y="168" text-anchor="end">mês 12</text></g>
-            <path class="ln ln--a" pathLength="1" d="M30 150 L53.6 139.2 L77.3 128.3 L100.9 117.5 L124.5 106.7 L148.2 95.8 L171.8 85 L195.5 74.2 L219.1 63.3 L242.7 52.5 L266.4 41.7 L290 30.8 L310 21.7"/>
-            <path class="ln ln--b" pathLength="1" d="M30 149 H310"/>
-            <text class="lb lb--a" x="250" y="20">Filme: 3.600 kg</text><text class="lb lb--b" x="310" y="140" text-anchor="end">LogistikBand: 0 kg</text>
-          </svg>
-        </div>
-        <div class="ch" data-ch="pay">
-          <p class="ch-t">Custo acumulado de um conjunto</p>
-          <svg class="lc" viewBox="0 0 320 180">
-            <g class="ax"><path d="M30 150H310M30 20V150"/><text x="30" y="168">1º uso</text><text x="310" y="168" text-anchor="end">30º uso</text></g>
-            <path class="ln ln--a" pathLength="1" d="M30 150 L310 37.6"/>
-            <path class="ln ln--b" pathLength="1" d="M30 96.4 H310"/>
-            <circle class="pp" cx="163.4" cy="96.4" r="6"/>
-            <text class="lb lb--a" x="306" y="30" text-anchor="end">Filme</text><text class="lb lb--b" x="306" y="88" text-anchor="end">Cintas: R$ 77</text>
-            <text class="lb lb--p" x="163.4" y="122" text-anchor="middle">15º uso: empatou</text>
-          </svg>
-        </div>
-        <p class="adv-foot">Cenário de referência: 300 g de filme por carga a R$ 18/kg; 2 cintas a R$ 38,60; 750 usos.</p>
-      </div>
-
-      <div class="adv-bar"><ol class="adv-dots" aria-hidden="true"><li class="is-on"></li><li></li><li></li><li></li></ol><a href="#calcular" data-focus-calc>Calcular a minha <svg aria-hidden="true"><use href="#i-ne"/></svg></a></div>
-    </div>
+  <div class="wrap adv-head">
+    <h2 id="adv-title" class="display">O que muda quando o filme <em>sai da operação.</em></h2>
+    <p class="adv-ref">Cenário de referência: 1.000 cargas por mês, 300 g de filme por carga a R$ 18/kg, 2 cintas de R$ 38,60 por carga e 750 usos por conjunto.</p>
   </div>
+  <div class="wrap adv-grid">
+    <figure class="adv-media" data-cursor="Segura firme" aria-hidden="true">
+      <img class="is-on" src="img/pallet.jpg" alt="" width="1100" height="1375" loading="lazy">
+      <img src="img/reutiliza.jpg" alt="" width="900" height="1125" loading="lazy">
+      <img src="img/l-ponta.jpg" alt="" width="700" height="875" loading="lazy">
+      <img src="img/operadora.jpg" alt="" width="1100" height="1375" loading="lazy">
+      <span class="rings"><i></i><i></i><i></i></span>
+      <svg class="arc" viewBox="0 0 400 520">
+        <circle cx="200" cy="260" r="150" fill="none" stroke="rgba(254,255,239,.3)" stroke-width="1.5" stroke-dasharray="2 6"/>
+        <path id="arc-path" fill="none" stroke="#FEFFEF" stroke-width="3" stroke-linecap="round"/>
+        <circle id="arc-a" r="7" fill="#FEFFEF"/><circle id="arc-b" r="7" fill="#FEFFEF"/>
+      </svg>
+      <span class="arc-pill" id="arc-pill">−98%</span>
+    </figure>
+
+    <ol class="adv-list">
+      <li class="adv-item is-on" data-arc=".98" data-pill="−98%">
+        <p class="adv-stat"><b>52x</b><span>menos<br>custo</span></p>
+        <p class="adv-sub">Em 750 cargas, o filme custa 52 vezes o que custa um conjunto de cintas.</p>
+        <div class="viz viz-bars">
+          <div class="vb"><span>Filme stretch</span><i style="--w:100%"></i><b>R$ 4.050</b></div>
+          <div class="vb vb--b"><span>LogistikBand</span><i style="--w:1.9%"></i><b>R$ 77</b></div>
+        </div>
+      </li>
+      <li class="adv-item" data-arc="1" data-pill="750 usos">
+        <p class="adv-stat"><b>750</b><span>usos por<br>conjunto</span></p>
+        <p class="adv-sub">O filme vai para o lixo na primeira carga. O conjunto volta para a próxima, 750 vezes.</p>
+        <div class="viz viz-ticks" data-ticks="all"><div class="tk"></div><p class="tk-l"><span>1º uso</span><span>750º uso</span></p></div>
+      </li>
+      <li class="adv-item" data-arc="1" data-pill="0 kg">
+        <p class="adv-stat"><b>0 kg</b><span>de filme<br>no lixo</span></p>
+        <p class="adv-sub">Menos plástico descartado a cada carga, mais perto das metas de ESG.</p>
+        <div class="viz viz-eq">
+          <p><span>Hoje</span><b>3,6 t</b><small>de filme por ano</small></p>
+          <p><span>Com as cintas</span><b class="z">0 kg</b><small>de filme por ano</small></p>
+        </div>
+      </li>
+      <li class="adv-item" data-arc=".02" data-pill="15º uso">
+        <p class="adv-stat"><b>15º</b><span>uso e<br>já pagou</span></p>
+        <p class="adv-sub">O investimento se paga no 15º uso. Os outros 735 são economia.</p>
+        <div class="viz viz-ticks" data-ticks="pay"><div class="tk"></div><p class="tk-l"><span class="r">15º uso: pago</span><span>735 usos de economia</span></p></div>
+      </li>
+    </ol>
+  </div>
+  <div class="wrap adv-cta"><a class="btn" href="#calcular" data-focus-calc>Calcular minha economia <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 </section>
 
 <!-- 03 · CONSTRUÇÃO (painéis em camadas) -->
@@ -261,17 +249,22 @@
 <!-- 04 · COMO FUNCIONA (jornada) -->
 <section data-grid class="sec journey" id="como-funciona" aria-labelledby="j-title">
  <div class="journey-track"><div class="journey-stick">
-  <div class="journey-bg"><img src="img/espiral-pallet.jpg" alt="" loading="lazy" width="1100" height="1375"></div>
+  <div class="journey-bg" aria-hidden="true">
+    <img class="is-on" src="img/ajusta.jpg" alt="" loading="lazy" width="1100" height="1375">
+    <img src="img/fecha.jpg" alt="" loading="lazy" width="1100" height="1375">
+    <img src="img/operadora.jpg" alt="" loading="lazy" width="1100" height="1375">
+    <img src="img/reutiliza.jpg" alt="" loading="lazy" width="900" height="1125">
+  </div>
   <div class="wrap journey-in">
     <h2 id="j-title" class="display">Ajusta. Fecha. Solta. <em>Reutiliza.</em></h2>
     <p class="lead">O mesmo conjunto volta para a próxima carga, centenas de vezes.</p>
     <ol class="steps" id="steps">
-      <li data-cursor="Na medida da carga"><span class="ring"><svg aria-hidden="true"><use href="#j-ajusta"/></svg></span><b>Ajusta</b><small>Envolve o palete e tensiona na medida.</small></li>
+      <li class="is-on" data-cursor="Na medida da carga"><span class="ring"><svg aria-hidden="true"><use href="#j-ajusta"/></svg></span><b>Ajusta</b><small>Envolve o palete e tensiona na medida.</small></li>
       <li data-cursor="Sem nós"><span class="ring"><svg aria-hidden="true"><use href="#j-fecha"/></svg></span><b>Fecha</b><small>O fecho adere à trama.</small></li>
       <li data-cursor="Sem estilete"><span class="ring"><svg aria-hidden="true"><use href="#j-solta"/></svg></span><b>Solta</b><small>Na chegada, abre com a mão.</small></li>
       <li data-cursor="Próxima carga"><span class="ring"><svg aria-hidden="true"><use href="#j-reutiliza"/></svg></span><b>Reutiliza</b><small>Enrola e volta para a linha.</small></li>
     </ol>
-    <div class="steps-line" aria-hidden="true"><i id="steps-fill"></i></div>
+    <ol class="steps-dots" aria-hidden="true"><li class="is-on"></li><li></li><li></li><li></li></ol>
   </div>
  </div></div>
 </section>
@@ -280,17 +273,11 @@
 
 <!-- CLIENTES -->
 <section data-grid class="sec clients" id="clientes" aria-labelledby="cl-title">
+  <div class="clients-in">
+    <p class="kicker">Empresas que já eliminaram o filme stretch</p>
+    <h2 id="cl-title" class="display">Quem já fixa carga <em>sem stretch.</em></h2>
+  </div>
   <div class="orbit" id="orbit">
-    <ul class="orbit-imgs" aria-hidden="true">
-      <li><img src="img/ajusta.jpg" alt="" loading="lazy"></li>
-      <li><img src="img/rolo.jpg" alt="" loading="lazy"></li>
-      <li><img src="img/trama.jpg" alt="" loading="lazy"></li>
-      <li><img src="img/enrolador.jpg" alt="" loading="lazy"></li>
-      <li><img src="img/l-ponta.jpg" alt="" loading="lazy"></li>
-      <li><img src="img/juncao.jpg" alt="" loading="lazy"></li>
-      <li><img src="img/fecha.jpg" alt="" loading="lazy"></li>
-      <li><img src="img/pallet.jpg" alt="" loading="lazy"></li>
-    </ul>
     <ul class="orbit-logos" aria-label="Clientes LogistikBand">
       <li><img src="img/clientes/bic.png" alt="BIC" loading="lazy"></li>
       <li><img src="img/clientes/costasul.png" alt="Costa Sul" loading="lazy"></li>
@@ -307,10 +294,6 @@
       <li><img src="img/clientes/usiminas.png" alt="Usiminas" loading="lazy"></li>
       <li><img src="img/clientes/viracopos.png" alt="Viracopos" loading="lazy"></li>
     </ul>
-  </div>
-  <div class="clients-in">
-    <p class="kicker">Empresas que já eliminaram o filme stretch</p>
-    <h2 id="cl-title" class="display">Quem já fixa carga <em>sem stretch.</em></h2>
   </div>
 </section>
 
@@ -353,6 +336,6 @@
     privacyUrl: ''   // Política de Privacidade oficial.
   };
 </script>
-<script src="app.js?v=23"></script>
+<script src="app.js?v=32"></script>
 </body>
 </html>
