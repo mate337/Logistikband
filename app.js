@@ -395,8 +395,10 @@
   var smooth = function (a, b, x) { var t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
   function prog(el, vh) { var r = el.getBoundingClientRect(); return -r.top / (r.height - vh); }
 
+  var heroImg = document.querySelector('.hero-bg img');
   function onScroll() {
     var vh = window.innerHeight;
+    if (heroImg && !reduce) { var hy = window.scrollY; if (hy < vh * 1.4) heroImg.style.transform = 'translate3d(0,' + (hy * 0.32).toFixed(1) + 'px,0)'; }
     if (advItems.length && window.innerWidth > 1023) {
       var best = 0, bd = 1e9;
       advItems.forEach(function (el, k) { var r = el.getBoundingClientRect(), d = Math.abs(r.top + r.height / 2 - vh / 2); if (d < bd) { bd = d; best = k; } });
