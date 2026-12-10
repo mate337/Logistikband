@@ -1,0 +1,8 @@
+{
+  "name": "logistikband-lp",
+  "private": true,
+  "description": "LP de captura — calculadora Stretch × LogistikBand",
+  "engines": { "node": "22.x" },
+  "scripts": { "test": "node tests/calc.test.js" },
+  "dependencies": { "@vercel/blob": "2.9.0" }
+}

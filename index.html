@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora Stretch × LogistikBand</title>
+<meta name="description" content="Descubra em 30 segundos quanto sua operação economiza trocando o filme stretch por cintas reutilizáveis LogistikBand.">
+<meta name="theme-color" content="#1A0100">
+<meta property="og:title" content="Quanto sua operação joga fora em filme stretch?">
+<meta property="og:description" content="Calculadora Stretch × LogistikBand: economia, payback e quantidade de cintas para sua operação.">
+<meta property="og:image" content="img/hero-armazem.jpg">
+<link rel="icon" href="logos/lb-badge_bege.svg">
+<script>
+  /* Fontes da marca (The Henston + IvyEpic) vêm do kit web do Adobe Fonts.
+     Cole aqui o ID do projeto web (fonts.adobe.com → Projetos web), ex.: 'abc1def'. */
+  window.LB_FONTS_KIT = '';
+  (function () {
+    var href = window.LB_FONTS_KIT ? 'https://use.typekit.net/' + window.LB_FONTS_KIT + '.css'
+      : (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'fonts/local-fonts.css' : '');
+    if (href) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = href; document.head.appendChild(l); }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=16">
+<link rel="preload" as="image" href="img/hero-armazem.jpg">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 22 14"><path d="M0 7h18M13 1.5 19 7l-6 5.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-ne" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-up" viewBox="0 0 40 40"><path d="M6 23l8 8L33 12" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 10h13v13" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M31.5 13A14 14 0 0 0 9 11.5"/><path d="M8.5 27A14 14 0 0 0 31 28.5"/><path d="M33 6v8h-8M7 34v-8h8"/></g></symbol>
+  <symbol id="i-times" viewBox="0 0 40 40"><path d="M11 11l18 18M29 11 11 29" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="i-strap" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><rect x="5" y="13" width="30" height="14" rx="3"/><path d="M5 20h30"/></g></symbol>
+  <symbol id="i-coin" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="4"><circle cx="20" cy="20" r="14"/><path d="M24 14h-6a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6h-6M20 10v4M20 26v4" stroke-width="3"/></g></symbol>
+  <symbol id="i-leaf" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 32C8 16 18 8 33 8c0 15-8 25-24 24z"/><path d="M8 32 22 18"/></g></symbol>
+  <symbol id="n-calc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></g></symbol>
+  <symbol id="n-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M7 16v-4M12 16V7M17 16v-7"/></g></symbol>
+  <symbol id="n-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 12.5 9 5 9-5M3 16.5l9 5 9-5"/></g></symbol>
+  <symbol id="n-cycle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8a8 8 0 0 0-13.5-1.5M5 16a8 8 0 0 0 13.5 1.5"/><path d="M19.5 3.5V8H15M4.5 20.5V16H9"/></g></symbol>
+  <symbol id="n-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><path d="M16 5.5a3 3 0 0 1 0 5.6M17.5 14c1.9.6 3.1 2.2 3.5 5"/></g></symbol>
+  <symbol id="n-help" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 0 1 5 .9c0 1.7-2.5 2.2-2.5 3.6M12 17h.01"/></g></symbol>
+  <symbol id="n-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="j-ajusta" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="8" y="14" width="32" height="24" rx="2"/><path d="M8 24h32M22 24v-4h14v8H22z"/></g></symbol>
+  <symbol id="j-fecha" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 20h22l8 6-8 6H6z"/><path d="M14 20v12M20 20v12"/><path d="M36 26h6"/></g></symbol>
+  <symbol id="j-solta" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 30h16l6-5M30 18l12 0"/><path d="M28 14l6 4-6 4"/></g></symbol>
+  <symbol id="j-reutiliza" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="5"/><path d="M24 12a12 12 0 0 1 12 12" stroke-width="4"/></g></symbol>
+</svg>
+
+<div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+<!-- Menu lateral (topicos) -->
+<nav class="rail" aria-label="Seções">
+  <a class="rail-logo" href="#calcular" aria-label="LogistikBand — início"><img src="logos/lb-badge_bege.svg" alt="" width="28" height="28"></a>
+  <ul>
+    <li><a href="#calcular" data-nav="calcular" aria-label="Calculadora"><svg aria-hidden="true"><use href="#n-calc"/></svg><span>Calculadora</span></a></li>
+    <li><a href="#vantagens" data-nav="vantagens" aria-label="Vantagens"><svg aria-hidden="true"><use href="#n-chart"/></svg><span>Vantagens</span></a></li>
+    <li><a href="#construcao" data-nav="construcao" aria-label="Construção"><svg aria-hidden="true"><use href="#n-layers"/></svg><span>Construção</span></a></li>
+    <li><a href="#como-funciona" data-nav="como-funciona" aria-label="Como funciona"><svg aria-hidden="true"><use href="#n-cycle"/></svg><span>Como funciona</span></a></li>
+    <li><a href="#clientes" data-nav="clientes" aria-label="Clientes"><svg aria-hidden="true"><use href="#n-users"/></svg><span>Clientes</span></a></li>
+    <li><a href="#duvidas" data-nav="duvidas" aria-label="Dúvidas"><svg aria-hidden="true"><use href="#n-help"/></svg><span>Dúvidas</span></a></li>
+  </ul>
+  <a class="rail-plus" href="#calcular" data-focus-calc aria-label="Calcular minha economia"><svg aria-hidden="true"><use href="#n-plus"/></svg><span>Calcular</span></a>
+</nav>
+
+<header class="top">
+  <a class="top-logo" href="#calcular"><img src="logos/lb-horizontal-by_bege.svg" alt="LogistikBand by Blubelt" width="176" height="29"></a>
+  <p class="top-meta"><span id="clock">BRT --:--</span><span>Fixação de carga sem filme</span></p>
+  <a class="top-link" href="#calcular" data-focus-calc>Calcular [ + ]</a>
+</header>
+
+<main>
+
+<!-- 01 · HERO + CALCULADORA -->
+<section class="sec hero" id="calcular" aria-labelledby="hero-title" data-label="[01] Calculadora">
+  <div class="hero-bg" data-cursor="Reutilizável"><img src="img/hero-armazem.jpg" alt="" width="1122" height="1402" fetchpriority="high"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="tag">Calculadora Stretch × LogistikBand</p>
+      <h1 id="hero-title" class="display">Quanto sua operação <em>joga fora</em> em filme stretch?</h1>
+      <p class="lead">Informe dois números e descubra quanto você economiza trocando o filme por cintas reutilizáveis LogistikBand.</p>
+      <ul class="facts">
+        <li><b>+</b>Até 750 ciclos por conjunto</li>
+        <li><b>+</b>Sem nós, sem ferramentas</li>
+        <li><b>+</b>Nenhum filme descartado por carga</li>
+      </ul>
+    </div>
+
+    <div class="calc" id="calc" aria-live="polite">
+      <div class="calc-progress" aria-hidden="true"><i class="on"></i><i></i></div>
+
+      <form id="f1" class="calc-step" novalidate>
+        <p class="calc-kicker">Passo 1 de 2</p>
+        <h2 class="calc-title">Calcule em 30 segundos</h2>
+        <div class="field" data-field="p">
+          <label for="in-p">Quanto você paga no kg do stretch?</label>
+          <div class="input"><span class="affix">R$</span><input id="in-p" name="p" inputmode="decimal" autocomplete="off" placeholder="18,00" aria-describedby="er-p"><span class="affix">/ kg</span></div>
+          <p class="error" id="er-p"></p>
+        </div>
+        <div class="field" data-field="V">
+          <label for="in-V">Quantas cargas paletizadas por mês?</label>
+          <div class="input"><input id="in-V" name="V" inputmode="numeric" autocomplete="off" placeholder="1.000" aria-describedby="er-V"><span class="affix">cargas / mês</span></div>
+          <p class="error" id="er-V"></p>
+        </div>
+        <div class="hook" id="hook"><span>Considerando cerca de 300 g de filme por carga.</span></div>
+        <button class="btn btn--full" type="submit">Calcular minha economia <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <p class="calc-fine">No próximo passo, seus dados para liberar o resultado.</p>
+      </form>
+
+      <form id="f2" class="calc-step" hidden novalidate>
+        <p class="calc-kicker">Passo 2 de 2</p>
+        <h2 class="calc-title" tabindex="-1" id="f2-title">Seu resultado está pronto.</h2>
+        <p class="calc-sub">Preencha para liberar economia, payback e a quantidade de cintas para a sua operação.</p>
+        <div class="field" data-field="nome"><label for="in-nome">Nome</label><div class="input"><input id="in-nome" autocomplete="name" aria-describedby="er-nome"></div><p class="error" id="er-nome"></p></div>
+        <div class="field" data-field="email"><label for="in-email">E-mail</label><div class="input"><input id="in-email" type="email" inputmode="email" autocomplete="email" aria-describedby="er-email"></div><p class="error" id="er-email"></p></div>
+        <div class="row2">
+          <div class="field" data-field="tel"><label for="in-tel">WhatsApp / telefone</label><div class="input"><input id="in-tel" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(11) 98765-4321" aria-describedby="er-tel"></div><p class="error" id="er-tel"></p></div>
+          <div class="field"><label for="in-empresa">Empresa <span class="opt">(opcional)</span></label><div class="input"><input id="in-empresa" autocomplete="organization"></div></div>
+        </div>
+        <div class="hp" aria-hidden="true"><label>Site<input id="in-website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="check"><input type="checkbox" id="in-optin"><span>Quero receber novidades da LogistikBand por e-mail (opcional).</span></label>
+        <p class="privacy">Usamos seus dados para mostrar esta simulação e atender seu interesse na LogistikBand. <a href="#" data-privacy>Política de Privacidade</a>.</p>
+        <p class="alert" id="f2-alert" role="alert"></p>
+        <button class="btn btn--full" type="submit" id="btn-lead"><span>Liberar meu resultado</span> <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button class="back" type="button" id="back1">← Alterar os números</button>
+      </form>
+
+      <div id="f3" class="calc-step" hidden>
+        <p class="calc-kicker ok">Resultado liberado</p>
+        <h2 class="calc-title" tabindex="-1" id="f3-title">Economia em 12 meses</h2>
+        <p class="calc-big" id="f3-value"></p>
+        <a class="btn btn--full" href="#resultado">Ver resultado completo <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <button class="back" type="button" id="redo">Refazer com outros números</button>
+      </div>
+    </div>
+  </div>
+  <div class="wrap hero-meta" aria-hidden="true"><span>LOGISTIKBAND® BY BLUBELT</span><span>REF. PLANILHA ROI 2026</span><span>ROLE ↓</span></div>
+</section>
+
+<!-- RESULTADO (aparece depois do cadastro) -->
+<section class="sec result" id="resultado" hidden aria-labelledby="res-title" data-label="[ ] Seu resultado">
+  <div class="wrap result-grid">
+    <div class="result-main">
+      <p class="tag tag--ghost">Seu resultado</p>
+      <h2 id="res-title" class="sr-only">Seu resultado</h2>
+      <p class="big"><small>R$</small><span id="r-big"></span></p>
+      <p class="big-label" id="r-big-label"></p>
+      <div class="bars">
+        <div class="bar"><div class="bar-l"><span>Filme stretch</span><b id="r-a"></b></div><div class="bar-t"><i id="bar-a"></i></div></div>
+        <div class="bar"><div class="bar-l"><span>LogistikBand</span><b id="r-b"></b></div><div class="bar-t"><i id="bar-b" class="b"></i></div></div>
+        <p class="bar-note" id="r-bars-note"></p>
+      </div>
+    </div>
+    <div class="tiles" id="tiles"></div>
+    <div class="result-foot">
+      <details class="assume">
+        <summary>Como calculamos</summary>
+        <div id="r-assume"></div>
+      </details>
+      <a class="btn btn--paper" href="#" id="btn-sales">Falar com um especialista <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <p class="sales-ok" id="sales-ok" role="status" hidden>Recebemos sua simulação. Um especialista da Blubelt vai falar com você pelo telefone informado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 · VANTAGENS (scroll) -->
+<section class="sec adv" id="vantagens" aria-labelledby="adv-title" data-label="[02] Vantagens">
+  <h2 id="adv-title" class="sr-only">Vantagens da LogistikBand</h2>
+  <div class="adv-track">
+    <div class="adv-stick">
+      <div class="adv-text" aria-live="polite">
+        <div class="adv-item is-on"><p class="adv-stat"><b>52x</b> <em>menos</em> custo</p><p class="adv-sub">O stretch custa 52 vezes o valor das cintas ao longo da vida útil de um conjunto.*</p></div>
+        <div class="adv-item"><p class="adv-stat"><b>750</b> <em>ciclos</em></p><p class="adv-sub">Cada conjunto volta para a próxima carga. O filme vai para o lixo já na primeira.</p></div>
+        <div class="adv-item"><p class="adv-stat"><b>0 kg</b> <em>de filme</em></p><p class="adv-sub">por carga fixada. Menos plástico descartado, mais perto das metas de ESG.</p></div>
+        <div class="adv-item"><p class="adv-stat"><b>15º</b> <em>uso</em></p><p class="adv-sub">É quando o investimento se paga no cenário de referência. Dali em diante, é economia.*</p></div>
+      </div>
+      <figure class="adv-media" data-cursor="Segura firme">
+        <img class="is-on" src="img/pallet.jpg" alt="Caixas paletizadas presas por cinta LogistikBand" width="1100" height="1375" loading="lazy">
+        <img src="img/reutiliza.jpg" alt="Rolos de LogistikBand prontos para o próximo uso" width="900" height="1125" loading="lazy">
+        <img src="img/fecha.jpg" alt="Fecho preto aderindo à trama vermelha" width="900" height="1125" loading="lazy">
+        <img src="img/operadora.jpg" alt="Operadora fixando a carga com LogistikBand" width="1100" height="1375" loading="lazy">
+        <svg class="arc" viewBox="0 0 400 520" aria-hidden="true">
+          <circle cx="200" cy="260" r="150" fill="none" stroke="rgba(254,255,239,.28)" stroke-width="1.5"/>
+          <path id="arc-path" fill="none" stroke="#FEFFEF" stroke-width="3" stroke-linecap="round"/>
+          <circle id="arc-a" r="9" fill="#FEFFEF"/><circle id="arc-b" r="9" fill="#FEFFEF"/>
+        </svg>
+        <span class="arc-pill" id="arc-pill">52x</span>
+      </figure>
+      <ol class="adv-dots" aria-hidden="true"><li class="is-on"></li><li></li><li></li><li></li></ol>
+      <div class="adv-bar"><span id="adv-count">01 / 04</span><a href="#calcular" data-focus-calc>Calcular a minha <svg aria-hidden="true"><use href="#i-ne"/></svg></a></div>
+      <p class="adv-foot">*Cenário de referência: 300 g de filme por carga a R$ 18/kg; conjunto de 2 cintas a R$ 38,60 cada; 750 ciclos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · CONSTRUÇÃO (painéis em camadas) -->
+<section class="sec build" id="construcao" aria-labelledby="build-title" data-label="[03] Construção">
+  <div class="build-track">
+    <div class="build-stick">
+      <div class="wrap build-head">
+        <h2 id="build-title" class="display">Cada camada <em>trabalha.</em></h2>
+        <p>Uma cinta pensada para fixar, soltar e voltar para a próxima carga.<span class="build-hint"> Role para abrir as camadas.</span></p>
+      </div>
+      <div class="stage">
+        <ol class="panels" id="panels">
+          <li class="panel" data-cursor="Face externa"><div class="ph"><img src="img/l-externa.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="pt"><span>01</span><h3>Face externa</h3><p>Malha preta resistente que envolve e contém a carga.</p></div></li>
+          <li class="panel" data-cursor="Face de fixação"><div class="ph"><img src="img/l-loop.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="pt"><span>02</span><h3>Face de fixação</h3><p>Trama vermelha que recebe o fecho em qualquer ponto da volta.</p></div></li>
+          <li class="panel" data-cursor="Fecho de ganchos"><div class="ph"><img src="img/l-gancho.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="pt"><span>03</span><h3>Fecho de ganchos</h3><p>Prende firme na trama e solta com a mão, sem ferramentas.</p></div></li>
+          <li class="panel" data-cursor="Ponta reforçada"><div class="ph"><img src="img/l-costura.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="pt"><span>04</span><h3>Ponta reforçada</h3><p>Costura em losangos e ponta chanfrada para puxar e ajustar.</p></div></li>
+          <li class="panel" data-cursor="Fivela metálica"><div class="ph"><img src="img/l-aco.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="pt"><span>05</span><h3>Fivela metálica</h3><p>Ferragem para tensionar, enrolar e guardar o conjunto.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · COMO FUNCIONA (jornada) -->
+<section class="sec journey" id="como-funciona" aria-labelledby="j-title" data-label="[04] Como funciona">
+  <div class="journey-bg"><img src="img/espiral-pallet.jpg" alt="" loading="lazy" width="1100" height="1375"></div>
+  <div class="wrap journey-in">
+    <h2 id="j-title" class="display">Ajusta. Fecha. Solta. <em>Reutiliza.</em></h2>
+    <p class="lead">O mesmo conjunto volta para a próxima carga, centenas de vezes.</p>
+    <ol class="steps">
+      <li data-cursor="Na medida da carga"><span class="ring"><svg aria-hidden="true"><use href="#j-ajusta"/></svg></span><b>Ajusta</b><small>Envolve o palete e tensiona na medida.</small></li>
+      <li data-cursor="Sem nós"><span class="ring"><svg aria-hidden="true"><use href="#j-fecha"/></svg></span><b>Fecha</b><small>O fecho adere à trama vermelha.</small></li>
+      <li data-cursor="Sem estilete"><span class="ring"><svg aria-hidden="true"><use href="#j-solta"/></svg></span><b>Solta</b><small>Na chegada, abre com a mão.</small></li>
+      <li data-cursor="Próxima carga"><span class="ring"><svg aria-hidden="true"><use href="#j-reutiliza"/></svg></span><b>Reutiliza</b><small>Enrola e volta para a linha.</small></li>
+    </ol>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="band-track"><span>Segura firme. <i></i> Solta fácil. <i></i> <em>Reutiliza.</em> <i></i></span><span>Segura firme. <i></i> Solta fácil. <i></i> <em>Reutiliza.</em> <i></i></span></div></div>
+
+<!-- 05 · CLIENTES -->
+<section class="sec clients" id="clientes" aria-labelledby="cl-title" data-label="[05] Clientes">
+  <div class="scatter" aria-hidden="true">
+    <img src="img/ajusta.jpg" alt="" loading="lazy" style="--x:18%;--y:12%;--w:120px;--s:.6">
+    <i style="--x:30%;--y:20%;--w:48px;--c:var(--red);--s:.3"></i>
+    <img src="img/rolo.jpg" alt="" loading="lazy" style="--x:44%;--y:6%;--w:104px;--s:.9">
+    <img src="img/trama.jpg" alt="" loading="lazy" style="--x:66%;--y:16%;--w:88px;--s:.4">
+    <i style="--x:80%;--y:30%;--w:40px;--c:var(--bordo);--s:.7"></i>
+    <img src="img/enrolador.jpg" alt="" loading="lazy" style="--x:78%;--y:56%;--w:124px;--s:.5">
+    <img src="img/l-ponta.jpg" alt="" loading="lazy" style="--x:68%;--y:74%;--w:92px;--s:.8">
+    <i style="--x:58%;--y:86%;--w:36px;--c:var(--ink-2);--s:.2"></i>
+    <img src="img/juncao.jpg" alt="" loading="lazy" style="--x:34%;--y:78%;--w:112px;--s:.7">
+    <img src="img/fecha.jpg" alt="" loading="lazy" style="--x:12%;--y:62%;--w:96px;--s:.4">
+    <i style="--x:10%;--y:40%;--w:52px;--c:#C9A46B;--s:.9"></i>
+  </div>
+  <div class="clients-in">
+    <p class="kicker">[ 05 ]</p>
+    <h2 id="cl-title" class="display">Quem já fixa carga <em>sem filme.</em></h2>
+    <p class="lead">Operações que trocaram o consumo de stretch por conjuntos reutilizáveis.</p>
+  </div>
+  <div class="wrap logos" aria-label="Clientes">
+    <ul>
+      <li>Logo cliente</li><li>Logo cliente</li><li>Logo cliente</li><li>Logo cliente</li><li>Logo cliente</li><li>Logo cliente</li>
+    </ul>
+    <p class="logos-note">Espaço para logos e depoimentos de clientes autorizados.</p>
+  </div>
+</section>
+
+<!-- 06 · DÚVIDAS -->
+<section class="sec faq" id="duvidas" aria-labelledby="faq-title" data-label="[06] Dúvidas">
+  <div class="wrap faq-grid">
+    <h2 id="faq-title" class="display">Antes de <em>calcular.</em></h2>
+    <div class="faq-list">
+      <details><summary>A LogistikBand substitui o stretch em qualquer carga?</summary><p>Depende da carga, da movimentação e da proteção necessária. A equipe Blubelt avalia a aplicação com você antes da implantação.</p></details>
+      <details><summary>Como a calculadora estima a quantidade de cintas?</summary><p>Consideramos 2 cintas por carga e que cada conjunto volta para uma nova carga a cada dia útil (22 por mês). Com 1.000 cargas por mês, são 46 conjuntos, ou 92 cintas.</p></details>
+      <details><summary>O que é um ciclo?</summary><p>Uma aplicação completa: fixar a carga, liberar e recuperar as cintas para a próxima. O conjunto considerado dura até 750 ciclos.</p></details>
+      <details><summary>A economia é garantida?</summary><p>É uma estimativa de materiais com base no preço do stretch e no volume informados. Mão de obra, frete e logística de retorno não entram na conta.</p></details>
+      <details><summary>Qual o preço da cinta?</summary><p>O preço aparece no resultado e vale como referência para compras acima de 300 unidades. A condição final é confirmada pela equipe comercial.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FECHAMENTO -->
+<section class="sec closing" aria-labelledby="close-title" data-label="[07] Próximo passo">
+  <div class="wrap closing-in">
+    <h2 id="close-title" class="display">Seu próximo palete pode sair <em>sem filme.</em></h2>
+    <a class="btn btn--paper" href="#calcular" data-focus-calc>Calcular minha economia <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="logos/lb-horizontal-by_bege.svg" alt="LogistikBand by Blubelt" width="200" height="33" loading="lazy">
+    <p>Cintas reutilizáveis para fixação de cargas paletizadas. LogistikBand® é uma marca Blubelt.</p>
+    <nav><a href="https://www.logistikband.com.br" rel="noopener">www.LOGISTIKBAND.com.br</a><a href="#" data-privacy>Política de Privacidade</a></nav>
+    <small>© 2026 Blubelt. Simulação estimativa de materiais; não constitui proposta comercial.</small>
+  </div>
+</footer>
+
+<script>
+  window.LB_CONFIG = {
+    salesUrl: '',    // link comercial oficial (ex.: https://wa.me/55...). Vazio = mensagem de retorno na página.
+    privacyUrl: ''   // Política de Privacidade oficial.
+  };
+</script>
+<script src="app.js?v=12"></script>
+</body>
+</html>
