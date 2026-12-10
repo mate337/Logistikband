@@ -21,6 +21,6 @@ Página de captura: o visitante informa **preço do kg do stretch** e **cargas p
 The Henston + IvyEpic vêm do Adobe Fonts. Crie um projeto web em fonts.adobe.com com as duas famílias e cole o ID em `window.LB_FONTS_KIT` no `index.html`. A pasta `fonts/` é só para prévia local e não vai para o Git.
 
 ## Pendências
-- ID do kit Adobe Fonts.
+
 - Links oficiais: comercial (`salesUrl`) e Política de Privacidade (`privacyUrl`) no fim do `index.html`.
-- Logos e depoimentos de clientes autorizados (seção Clientes).
+- Depoimentos de clientes (os logos vêm do site logistikband.com.br, em img/clientes/).

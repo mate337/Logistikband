@@ -13,17 +13,18 @@
 <script>
   /* Fontes da marca (The Henston + IvyEpic) vêm do kit web do Adobe Fonts.
      Cole aqui o ID do projeto web (fonts.adobe.com → Projetos web), ex.: 'abc1def'. */
-  window.LB_FONTS_KIT = '';
+  window.LB_FONTS_KIT = 'gbc0ocp';
   (function () {
-    var href = window.LB_FONTS_KIT ? 'https://use.typekit.net/' + window.LB_FONTS_KIT + '.css'
-      : (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'fonts/local-fonts.css' : '');
+    var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    var href = local ? 'fonts/local-fonts.css' : (window.LB_FONTS_KIT ? 'https://use.typekit.net/' + window.LB_FONTS_KIT + '.css' : '');
     if (href) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = href; document.head.appendChild(l); }
   })();
 </script>
+<link rel="preconnect" href="https://use.typekit.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=16">
+<link rel="stylesheet" href="styles.css?v=19">
 <link rel="preload" as="image" href="img/hero-armazem.jpg">
 </head>
 <body>
@@ -254,11 +255,10 @@
     <h2 id="cl-title" class="display">Quem já fixa carga <em>sem filme.</em></h2>
     <p class="lead">Operações que trocaram o consumo de stretch por conjuntos reutilizáveis.</p>
   </div>
-  <div class="wrap logos" aria-label="Clientes">
-    <ul>
-      <li>Logo cliente</li><li>Logo cliente</li><li>Logo cliente</li><li>Logo cliente</li><li>Logo cliente</li><li>Logo cliente</li>
-    </ul>
-    <p class="logos-note">Espaço para logos e depoimentos de clientes autorizados.</p>
+  <div class="logos" aria-labelledby="logos-title">
+    <p class="logos-title" id="logos-title">Empresas que já eliminaram o filme stretch</p>
+    <div class="logo-row"><ul class="logo-track"><li><img src="img/clientes/bic.png" alt="BIC" width="131" height="47" loading="lazy"></li><li><img src="img/clientes/costasul.png" alt="Costa Sul" width="176" height="48" loading="lazy"></li><li><img src="img/clientes/eurofarma.png" alt="Eurofarma" width="166" height="68" loading="lazy"></li><li><img src="img/clientes/growth.png" alt="Growth Supplements" width="136" height="43" loading="lazy"></li><li><img src="img/clientes/koch.png" alt="Koch" width="188" height="30" loading="lazy"></li><li><img src="img/clientes/lifemed.png" alt="Lifemed" width="146" height="37" loading="lazy"></li><li><img src="img/clientes/magazineluiza.png" alt="Magazine Luiza" width="172" height="22" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/bic.png" alt="" width="131" height="47" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/costasul.png" alt="" width="176" height="48" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/eurofarma.png" alt="" width="166" height="68" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/growth.png" alt="" width="136" height="43" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/koch.png" alt="" width="188" height="30" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/lifemed.png" alt="" width="146" height="37" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/magazineluiza.png" alt="" width="172" height="22" loading="lazy"></li></ul></div>
+    <div class="logo-row logo-row--rev"><ul class="logo-track"><li><img src="img/clientes/mercadolivre.png" alt="Mercado Livre" width="179" height="46" loading="lazy"></li><li><img src="img/clientes/muffato.png" alt="Muffato" width="132" height="50" loading="lazy"></li><li><img src="img/clientes/polenghi.png" alt="Polenghi" width="153" height="57" loading="lazy"></li><li><img src="img/clientes/samsung.png" alt="Samsung" width="160" height="25" loading="lazy"></li><li><img src="img/clientes/tirolez.png" alt="Tirolez" width="148" height="46" loading="lazy"></li><li><img src="img/clientes/usiminas.png" alt="Usiminas" width="171" height="28" loading="lazy"></li><li><img src="img/clientes/viracopos.png" alt="Viracopos" width="130" height="59" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/mercadolivre.png" alt="" width="179" height="46" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/muffato.png" alt="" width="132" height="50" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/polenghi.png" alt="" width="153" height="57" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/samsung.png" alt="" width="160" height="25" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/tirolez.png" alt="" width="148" height="46" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/usiminas.png" alt="" width="171" height="28" loading="lazy"></li><li aria-hidden="true"><img src="img/clientes/viracopos.png" alt="" width="130" height="59" loading="lazy"></li></ul></div>
   </div>
 </section>
 
