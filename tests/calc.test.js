@@ -52,5 +52,8 @@ check('estimate: V=10 → 1 conjunto', estimate({ p: 18, V: 10 }).sets === 1);
 check('estimate: V decimal inválido', estimate({ p: 18, V: 10.5 }).ok === false);
 check('estimate: p vazio inválido', estimate({ p: null, V: 100 }).ok === false);
 
+check('estimate: 36 meses recompra (2 compras)', r.horizons.m36.purchasesPerSet === 2, r.horizons.m36.purchasesPerSet);
+check('estimate: ciclo completo = 750 usos', r.horizons.life.usesPerSet === 750);
+
 console.log(fail ? `\n${fail} falha(s)` : '\nTodos os casos conferem.');
 process.exit(fail ? 1 : 0);

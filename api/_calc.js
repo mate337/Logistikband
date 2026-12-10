@@ -134,6 +134,12 @@
     r.pricePerStrap = c.u;
     r.filmKgYear = (i.V * 12 * c.g) / 1000;
     r.paybackDays = r.paybackMonths != null ? r.paybackMonths * 30.4 : null;
+    var base = { g: c.g, L: c.L, stretchPerUse: r.stretchPerUse, investPerSet: r.investPerSet };
+    r.horizons = {
+      m12: r.year,
+      m36: horizon(36 * r.usesPerSetMonth, base, N),
+      life: r.life
+    };
     return r;
   }
 
